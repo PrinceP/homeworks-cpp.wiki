@@ -1,7 +1,7 @@
 ```
 Author: PrinceP
-Branch: example_task
-Commit: 2dcaab3746126e759b63c6672b9ed0011610bf9b
+Branch: hello_world
+Commit: be19433eec6d7d72a55a2dd9c143d3bffbfc8714
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
